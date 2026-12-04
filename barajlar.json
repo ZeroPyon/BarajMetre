@@ -1,6 +1,6 @@
 {
     "meta": {
-        "last_update": "2026-12-03 09:47:09",
+        "last_update": "2026-12-04 16:40:25",
         "source": "BarajMetre (Mega Paket - Hibrit)"
     },
     "cities": [
@@ -8,241 +8,241 @@
             "city": "İstanbul",
             "rate": 36.5,
             "status": "success",
-            "last_check": "2026-12-03T09:43:20.942981"
+            "last_check": "2026-12-04T16:36:37.623197"
         },
         {
             "city": "Ankara",
             "rate": 36.73,
             "status": "success",
-            "last_check": "2026-12-03T09:43:21.990600"
+            "last_check": "2026-12-04T16:36:38.629881"
         },
         {
             "city": "Bursa",
-            "rate": 77.63,
+            "rate": 77.42,
             "status": "success",
-            "last_check": "2026-12-03T09:43:25.185512"
+            "last_check": "2026-12-04T16:36:41.836055"
         },
         {
             "city": "Adana",
             "rate": 68.97,
             "status": "success",
-            "last_check": "2026-12-03T09:43:32.851642"
+            "last_check": "2026-12-04T16:36:49.765338"
         },
         {
             "city": "Trabzon",
             "rate": 0.0,
             "status": "failed",
-            "last_check": "2026-12-03T09:43:48.551124"
+            "last_check": "2026-12-04T16:37:05.051694"
         },
         {
             "city": "Aydın",
             "rate": 0.0,
             "status": "failed",
-            "last_check": "2026-12-03T09:44:48.610367"
+            "last_check": "2026-12-04T16:38:05.110568"
         },
         {
             "city": "Balıkesir",
             "rate": 95.68,
             "status": "success",
-            "last_check": "2026-12-03T09:46:18.653396"
+            "last_check": "2026-12-04T16:39:35.136409"
         },
         {
             "city": "Muğla",
             "rate": 0.0,
             "status": "failed",
-            "last_check": "2026-12-03T09:46:24.164362"
+            "last_check": "2026-12-04T16:39:40.239351"
         },
         {
             "city": "Sakarya",
-            "rate": 31.2,
+            "rate": 31.29,
             "status": "success",
-            "last_check": "2026-12-03T09:46:32.867760"
+            "last_check": "2026-12-04T16:39:49.101500"
         },
         {
             "city": "Erzurum",
             "rate": 35.0,
             "status": "success",
-            "last_check": "2026-12-03T09:46:32.867781"
+            "last_check": "2026-12-04T16:39:49.101522"
         },
         {
             "city": "İzmir",
-            "rate": 43.33,
+            "rate": 43.28,
             "status": "success",
-            "last_check": "2026-12-03T09:46:34.366873"
+            "last_check": "2026-12-04T16:39:50.857283"
         },
         {
             "city": "Kocaeli",
-            "rate": 75.56,
+            "rate": 77.64,
             "status": "success",
-            "last_check": "2026-12-03T09:46:41.112054"
+            "last_check": "2026-12-04T16:39:57.653702"
         },
         {
             "city": "Samsun",
-            "rate": 78.98,
+            "rate": 80.34,
             "status": "success",
-            "last_check": "2026-12-03T09:46:58.730130"
+            "last_check": "2026-12-04T16:40:15.178169"
         },
         {
             "city": "Konya",
-            "rate": 36.63,
+            "rate": 36.74,
             "status": "success",
-            "last_check": "2026-12-03T09:47:09.570976"
+            "last_check": "2026-12-04T16:40:25.585091"
         },
         {
             "city": "Edirne",
             "rate": 55.4,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618452"
+            "last_check": "2026-12-04T16:40:25.634421"
         },
         {
             "city": "Tekirdağ",
             "rate": 42.1,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618468"
+            "last_check": "2026-12-04T16:40:25.634435"
         },
         {
             "city": "Çanakkale",
             "rate": 38.5,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618472"
+            "last_check": "2026-12-04T16:40:25.634440"
         },
         {
             "city": "Manisa",
             "rate": 25.0,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618476"
+            "last_check": "2026-12-04T16:40:25.634444"
         },
         {
             "city": "Antalya",
             "rate": 48.75,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618480"
+            "last_check": "2026-12-04T16:40:25.634447"
         },
         {
             "city": "Mersin",
             "rate": 60.2,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618483"
+            "last_check": "2026-12-04T16:40:25.634450"
         },
         {
             "city": "Hatay",
             "rate": 35.0,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618486"
+            "last_check": "2026-12-04T16:40:25.634453"
         },
         {
             "city": "Gaziantep",
             "rate": 20.15,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618489"
+            "last_check": "2026-12-04T16:40:25.634457"
         },
         {
             "city": "Kahramanmaraş",
             "rate": 45.0,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618492"
+            "last_check": "2026-12-04T16:40:25.634461"
         },
         {
             "city": "Malatya",
             "rate": 45.5,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618496"
+            "last_check": "2026-12-04T16:40:25.634464"
         },
         {
             "city": "Sivas",
             "rate": 22.8,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618499"
+            "last_check": "2026-12-04T16:40:25.634467"
         },
         {
             "city": "Kayseri",
             "rate": 30.0,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618502"
+            "last_check": "2026-12-04T16:40:25.634471"
         },
         {
             "city": "Eskişehir",
             "rate": 40.0,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618505"
+            "last_check": "2026-12-04T16:40:25.634475"
         },
         {
             "city": "Kütahya",
             "rate": 50.0,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618509"
+            "last_check": "2026-12-04T16:40:25.634478"
         },
         {
             "city": "Yozgat",
             "rate": 15.0,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618512"
+            "last_check": "2026-12-04T16:40:25.634482"
         },
         {
             "city": "Çorum",
             "rate": 28.0,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618516"
+            "last_check": "2026-12-04T16:40:25.634486"
         },
         {
             "city": "Tokat",
             "rate": 33.0,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618519"
+            "last_check": "2026-12-04T16:40:25.634489"
         },
         {
             "city": "Amasya",
             "rate": 41.0,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618522"
+            "last_check": "2026-12-04T16:40:25.634493"
         },
         {
             "city": "Elazığ",
             "rate": 55.0,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618526"
+            "last_check": "2026-12-04T16:40:25.634497"
         },
         {
             "city": "Diyarbakır",
             "rate": 60.0,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618529"
+            "last_check": "2026-12-04T16:40:25.634501"
         },
         {
             "city": "Batman",
             "rate": 65.0,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618533"
+            "last_check": "2026-12-04T16:40:25.634505"
         },
         {
             "city": "Şanlıurfa",
             "rate": 70.0,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618537"
+            "last_check": "2026-12-04T16:40:25.634509"
         },
         {
             "city": "Mardin",
             "rate": 25.0,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618540"
+            "last_check": "2026-12-04T16:40:25.634512"
         },
         {
             "city": "Van",
             "rate": 35.0,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618543"
+            "last_check": "2026-12-04T16:40:25.634516"
         },
         {
             "city": "Kars",
             "rate": 40.0,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618547"
+            "last_check": "2026-12-04T16:40:25.634520"
         },
         {
             "city": "Denizli",
             "rate": 18.0,
             "status": "manual",
-            "last_check": "2026-12-03T09:47:09.618551"
+            "last_check": "2026-12-04T16:40:25.634524"
         }
     ]
 }
